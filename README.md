@@ -1,7 +1,6 @@
 # Speech Weekly
-
-
 > **Latest issue: [Week 47 — Nov 16–22, 2026](issues/2026-W47-nov-16-22.md)**
+
 A weekly digest of what matters in speech and audio AI: research, news, and product
 announcements — curated by hand, published every week.
 
