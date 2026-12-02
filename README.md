@@ -1,5 +1,5 @@
 # Speech Weekly
-> **Latest issue: [Week 47 — Nov 16–22, 2026](issues/2026-W47-nov-16-22.md)**
+> **Latest issue: [Week 48 — Nov 23–29, 2026](issues/2026-W48-nov-23-29.md)**
 
 A weekly digest of what matters in speech and audio AI: research, news, and product
 announcements — curated by hand, published every week.
@@ -22,16 +22,17 @@ mirrored to a GitHub Issue labeled `weekly`.
 
 ## Latest issue
 
-**[Week 47 — Nov 16–22, 2026](issues/2026-W47-nov-16-22.md)** — HUMAIN's Arabic-first
-speech AI platform launch · Crunchbase reports voice AI at its funding peak ·
-InfoTalk's free Cantonese AI hotline in Hong Kong · 17 arXiv picks across TTS, ASR,
-voice agents, deepfake detection, and speech-for-health · ZONOS3-Mini & Higgs Audio v3
-ported to llama.cpp · *Trend to watch:* speech AI going multilingual and on-device.
+**[Week 48 — Nov 23–29, 2026](issues/2026-W48-nov-23-29.md)** — DeepL Aure v2
+halves voice-translation latency · India's MeitY launches Chariot-1 with
+multilingual TTS for 10 Indian languages · Levenza buys Fluid Inference to add
+voice to enterprise agents · 16 arXiv picks · DeNA's first open-weights
+Japanese listening models · *Trend to watch:* voice becoming a swappable layer.
 
 ## Table of contents
 
 | Week covered | Issue file | Published | Headlines |
 |--------------|-----------|-----------|-----------|
+| Nov 23 – 29, 2026 | [`issues/2026-W48-nov-23-29.md`](issues/2026-W48-nov-23-29.md) | Dec 2, 2026 | DeepL Aure v2 latency cut; MeitY Chariot-1 TTS; Levenza voice acquisition |
 | Nov 16 – 22, 2026 | [`issues/2026-W47-nov-16-22.md`](issues/2026-W47-nov-16-22.md) | Nov 23, 2026 | HUMAIN Arabic-first speech AI; voice AI funding peak; CantoTalk in HK |
 | Nov 9 – 15, 2026 | [`issues/2026-W46-nov-09-15.md`](issues/2026-W46-nov-09-15.md) | Nov 18, 2026 | Microsoft MAI-Transcribe-2 ASR trifecta; OpenAI GPT-Realtime-2 voice stack |
 | Nov 2 – 8, 2026 | [`issues/2026-W45-nov-02-08.md`](issues/2026-W45-nov-02-08.md) | Nov 11, 2026 | Sesame open-weights voice; ElevenLabs agent platform; Voxtral multilingual ASR |
