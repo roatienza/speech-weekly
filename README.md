@@ -1,5 +1,5 @@
 # Speech Weekly
-> **Latest issue: [Week 48 — Nov 23–29, 2026](issues/2026-W48-nov-23-29.md)**
+> **Latest issue: [Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md)**
 
 A weekly digest of what matters in speech and audio AI: research, news, and product
 announcements — curated by hand, published every week.
@@ -22,16 +22,17 @@ mirrored to a GitHub Issue labeled `weekly`.
 
 ## Latest issue
 
-**[Week 48 — Nov 23–29, 2026](issues/2026-W48-nov-23-29.md)** — DeepL Aure v2
-halves voice-translation latency · India's MeitY launches Chariot-1 with
-multilingual TTS for 10 Indian languages · Levenza buys Fluid Inference to add
-voice to enterprise agents · 16 arXiv picks · DeNA's first open-weights
-Japanese listening models · *Trend to watch:* voice becoming a swappable layer.
+**[Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md)** — Google
+Gemini 4 Live cuts voice response time to 0.39s · Mistral Voxtral Transcribe 3
+jumps to 53 languages · PNP voice-clone scam warnings · 25 arXiv picks ·
+open-weight Spero-1 TTS · *Trend to watch:* realtime voice AI benchmarked like
+realtime systems.
 
 ## Table of contents
 
 | Week covered | Issue file | Published | Headlines |
 |--------------|-----------|-----------|-----------|
+| Nov 30 – Dec 6, 2026 | [`issues/2026-W49-nov-30-dec-06.md`](issues/2026-W49-nov-30-dec-06.md) | Dec 10, 2026 | Gemini 4 Live 0.39s voice; Voxtral Transcribe 3 (53 langs); PNP voice-clone scam warning |
 | Nov 23 – 29, 2026 | [`issues/2026-W48-nov-23-29.md`](issues/2026-W48-nov-23-29.md) | Dec 2, 2026 | DeepL Aure v2 latency cut; MeitY Chariot-1 TTS; Levenza voice acquisition |
 | Nov 16 – 22, 2026 | [`issues/2026-W47-nov-16-22.md`](issues/2026-W47-nov-16-22.md) | Nov 23, 2026 | HUMAIN Arabic-first speech AI; voice AI funding peak; CantoTalk in HK |
 | Nov 9 – 15, 2026 | [`issues/2026-W46-nov-09-15.md`](issues/2026-W46-nov-09-15.md) | Nov 18, 2026 | Microsoft MAI-Transcribe-2 ASR trifecta; OpenAI GPT-Realtime-2 voice stack |
