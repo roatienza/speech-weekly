@@ -1,5 +1,5 @@
 # Speech Weekly
-> **Latest issue: [Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md)**
+> **Latest issue: [Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md)**
 
 A weekly digest of what matters in speech and audio AI: research, news, and product
 announcements — curated by hand, published every week.
@@ -22,16 +22,17 @@ mirrored to a GitHub Issue labeled `weekly`.
 
 ## Latest issue
 
-**[Week 49 — Nov 30–Dec 6, 2026](issues/2026-W49-nov-30-dec-06.md)** — Google
-Gemini 4 Live cuts voice response time to 0.39s · Mistral Voxtral Transcribe 3
-jumps to 53 languages · PNP voice-clone scam warnings · 25 arXiv picks ·
-open-weight Spero-1 TTS · *Trend to watch:* realtime voice AI benchmarked like
-realtime systems.
+**[Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md)** — Google
+counters with Gemini Transcribe 1/Live 1 · Cohere ships top open-weight ASR
+under Apache-2.0 · ElevenLabs's four-front week · 27 arXiv picks · open
+SkyAudio-V1 audio editing · *Trend to watch:* ASR as a platform battleground,
+and quality judgment moving to reward models.
 
 ## Table of contents
 
 | Week covered | Issue file | Published | Headlines |
 |--------------|-----------|-----------|-----------|
+| Dec 7 – 13, 2026 | [`issues/2026-W50-dec-07-13.md`](issues/2026-W50-dec-07-13.md) | Dec 17, 2026 | Gemini Transcribe 1/Live 1; Cohere Transcribe 2 open ASR; ElevenLabs Impact Album & ElevenAI; Hashgraph caller verification |
 | Nov 30 – Dec 6, 2026 | [`issues/2026-W49-nov-30-dec-06.md`](issues/2026-W49-nov-30-dec-06.md) | Dec 10, 2026 | Gemini 4 Live 0.39s voice; Voxtral Transcribe 3 (53 langs); PNP voice-clone scam warning |
 | Nov 23 – 29, 2026 | [`issues/2026-W48-nov-23-29.md`](issues/2026-W48-nov-23-29.md) | Dec 2, 2026 | DeepL Aure v2 latency cut; MeitY Chariot-1 TTS; Levenza voice acquisition |
 | Nov 16 – 22, 2026 | [`issues/2026-W47-nov-16-22.md`](issues/2026-W47-nov-16-22.md) | Nov 23, 2026 | HUMAIN Arabic-first speech AI; voice AI funding peak; CantoTalk in HK |
