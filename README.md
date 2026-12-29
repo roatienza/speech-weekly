@@ -1,5 +1,5 @@
 # Speech Weekly
-> **Latest issue: [Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md)**
+> **Latest issue: [Week 51 — Dec 14–20, 2026](issues/2026-W51-dec-14-20.md)**
 
 A weekly digest of what matters in speech and audio AI: research, news, and product
 announcements — curated by hand, published every week.
@@ -22,16 +22,18 @@ mirrored to a GitHub Issue labeled `weekly`.
 
 ## Latest issue
 
-**[Week 50 — Dec 7–13, 2026](issues/2026-W50-dec-07-13.md)** — Google
-counters with Gemini Transcribe 1/Live 1 · Cohere ships top open-weight ASR
-under Apache-2.0 · ElevenLabs's four-front week · 27 arXiv picks · open
-SkyAudio-V1 audio editing · *Trend to watch:* ASR as a platform battleground,
-and quality judgment moving to reward models.
+**[Week 51 — Dec 14–20, 2026](issues/2026-W51-dec-14-20.md)** — OpenAI's
+GPT-Live-1.2 makes full-duplex video the ChatGPT default · Google counters with
+Gemini Live Duplex 1 at the top of the speech index · Anthropic Quick Write
+puts Claude dictation in every app · 37 arXiv picks · Fish Audio open-weights
+its turn detector · *Trend to watch:* full duplex stops being a feature and
+becomes the product's shape.
 
 ## Table of contents
 
 | Week covered | Issue file | Published | Headlines |
 |--------------|-----------|-----------|-----------|
+| Dec 14 – 20, 2026 | [`issues/2026-W51-dec-14-20.md`](issues/2026-W51-dec-14-20.md) | Dec 29, 2026 | GPT-Live-1.2 full-duplex video; Gemini Live Duplex 1; Claude Quick Write dictation; Fish Audio open turn detector |
 | Dec 7 – 13, 2026 | [`issues/2026-W50-dec-07-13.md`](issues/2026-W50-dec-07-13.md) | Dec 17, 2026 | Gemini Transcribe 1/Live 1; Cohere Transcribe 2 open ASR; ElevenLabs Impact Album & ElevenAI; Hashgraph caller verification |
 | Nov 30 – Dec 6, 2026 | [`issues/2026-W49-nov-30-dec-06.md`](issues/2026-W49-nov-30-dec-06.md) | Dec 10, 2026 | Gemini 4 Live 0.39s voice; Voxtral Transcribe 3 (53 langs); PNP voice-clone scam warning |
 | Nov 23 – 29, 2026 | [`issues/2026-W48-nov-23-29.md`](issues/2026-W48-nov-23-29.md) | Dec 2, 2026 | DeepL Aure v2 latency cut; MeitY Chariot-1 TTS; Levenza voice acquisition |
